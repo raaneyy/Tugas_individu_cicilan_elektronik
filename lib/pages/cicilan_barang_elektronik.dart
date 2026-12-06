@@ -11,7 +11,6 @@ class InstallmentApplicationPage extends StatefulWidget {
 
 class _InstallmentApplicationPageState
     extends State<InstallmentApplicationPage> {
-  // ===================== [INPUT] State, Controller, FocusNode =====================
   final _formKey = GlobalKey<FormState>();
 
   late final TextEditingController _nikController;
@@ -62,7 +61,6 @@ class _InstallmentApplicationPageState
   int get _price => int.tryParse(_priceController.text) ?? 0;
   int get _dp => int.tryParse(_dpController.text) ?? 0;
 
-  // 20% dari harga
   int get _minDp => (_price + 4) ~/ 5;
 
   bool get _canCalculate =>
